@@ -21,8 +21,10 @@ Deliberately excluded:
 ## Install
 
 ```bash
-npm install wifi-qr-core
+npm install github:shz80808-byte/wifi-qr-core
 ```
+
+(The package is source-first; no npm registry publish is required for the initial MIT release.)
 
 For local development:
 
